@@ -14,13 +14,17 @@
     <div class="topnote">
       FICTIONAL DEMONSTRATION WEBSITE • Portfolio images are illustrative
     </div>
-    <header class="container nav">
-      <a class="brand" href="#">STUDIO <span>HABITAT</span></a>
-      <nav class="navlinks">
-        <a href="#projects">Projects</a><a href="#approach">Approach</a
-        ><a href="#contact">Contact</a>
-      </nav>
-      <a class="btn dark" href="#contact">Book a consultation</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="./" aria-label="Studio Habitat home"
+          >STUDIO <span>HABITAT</span></a
+        >
+        <nav class="navlinks" aria-label="Main navigation">
+          <a href="#projects">Projects</a><a href="#approach">Approach</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <a class="btn dark" href="#contact">Book a consultation</a>
+      </div>
     </header>
     <section class="subhero">
       <div class="container">
@@ -53,21 +57,33 @@
           <img
             src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=85"
             alt="Contemporary living room"
+            loading="lazy"
+            decoding="async"
           /><img
             src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=85"
             alt="Modern home interior"
+            loading="lazy"
+            decoding="async"
           /><img
             src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=85"
             alt="Minimalist interior"
+            loading="lazy"
+            decoding="async"
           /><img
             src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=85"
             alt="Living room detail"
+            loading="lazy"
+            decoding="async"
           /><img
             src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=85"
             alt="Dining area"
+            loading="lazy"
+            decoding="async"
           /><img
             src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=85"
             alt="Bedroom interior"
+            loading="lazy"
+            decoding="async"
           />
         </div>
       </div>
@@ -93,6 +109,8 @@
           class="photo"
           src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"
           alt="Warm contemporary interior"
+          loading="lazy"
+          decoding="async"
         />
       </div>
     </section>
@@ -151,16 +169,32 @@
               );
             "
           >
-            <input required placeholder="Your name" /><input
-              required
+            <label for="name">Your name</label>
+            <input id="name" name="name" autocomplete="name" required />
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
               type="email"
-              placeholder="Email address"
-            /><input placeholder="Phone number" /><select>
-              <option>Project type</option>
-              <option>Residential</option>
-              <option>Commercial</option>
-              <option>Consultation</option></select
-            ><textarea placeholder="Tell us about your project"></textarea
+              autocomplete="email"
+              required
+            />
+            <label for="phone">Phone number (optional)</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+            />
+            <label for="project-type">Project type</label>
+            <select id="project-type" name="project-type" required>
+              <option value="" disabled selected>Select a project type</option>
+              <option value="residential">Residential</option>
+              <option value="commercial">Commercial</option>
+              <option value="consultation">Consultation</option>
+            </select>
+            <label for="project-details">Tell us about your project</label>
+            <textarea id="project-details" name="project-details"></textarea
             ><button type="submit">Send enquiry</button>
           </form>
         </div>
